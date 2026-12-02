@@ -1,0 +1,38 @@
+====== STUDENT REPORT CARD ======
+
+Student Name: Afreen Ubedulla Pirjade
+Roll Number: Co2361
+
+Subject 1: 95.0
+Subject 2: 94.0
+Subject 3: 96.0
+Subject 4: 94.0
+Subject 5: 93.0
+
+Total Marks: 472.0 / 500
+Percentage: 94.4%
+Grade: A+
+CGPA: 9.94
+Rank: 1
+
+==================================
+
+====== STUDENT REPORT CARD ======
+
+Student Name: Armish Ubedulla Pirjade
+Roll Number: Co2300
+
+Subject 1: 82.0
+Subject 2: 98.0
+Subject 3: 89.0
+Subject 4: 90.0
+Subject 5: 95.0
+
+Total Marks: 454.0 / 500
+Percentage: 90.8%
+Grade: A+
+CGPA: 9.56
+Rank: 1
+
+==================================
+

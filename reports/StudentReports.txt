@@ -1,0 +1,33 @@
+STUDENT RESULT PROCESSING SYSTEM
+ALL STUDENT REPORT CARDS
+=========================================
+
+Name: Afreen ubedulla pirjade
+Roll Number: CO2361
+Class: SY
+Java: 98/100
+DSA: 97/100
+DBMS: 95/100
+Operating System: 94/100
+Mathematics: 96/100
+Total: 480/500
+Percentage: 96.00%
+Grade: A+
+CGPA: 9.60
+Rank: 1
+-----------------------------------------
+
+Name: Armish
+Roll Number: CO2300
+Class: SY
+Java: 98/100
+DSA: 89/100
+DBMS: 85/100
+Operating System: 88/100
+Mathematics: 90/100
+Total: 450/500
+Percentage: 90.00%
+Grade: A+
+CGPA: 9.00
+Rank: 2
+-----------------------------------------
